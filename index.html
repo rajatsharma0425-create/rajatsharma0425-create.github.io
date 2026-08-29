@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rajat Sharma — Software Engineer</title>
+<meta name="description" content="Software Engineer at UBS specializing in AI & Data Infrastructure, backend systems, and cloud-native architecture. MNIT Jaipur graduate, Azure certified." />
+<meta name="keywords" content="Rajat Sharma, Software Engineer, UBS, Java, Python, Spring Boot, Azure, ESG, Investment Banking, MNIT Jaipur" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root {
+  --bg-base: #060609;
+  --bg-surface: #0d0d15;
+  --bg-card: #12121f;
+  --bg-elevated: #1a1a2e;
+  --accent: #4361ee;
+  --accent-light: #6c83f7;
+  --accent-glow: rgba(67,97,238,0.15);
+  --green: #10b981;
+  --green-glow: rgba(16,185,129,0.15);
+  --purple: #8b5cf6;
+  --amber: #f59e0b;
+  --red: #ef4444;
+  --text-1: #ededf4;
+  --text-2: #9494ae;
+  --text-3: #5e5e76;
+  --border: rgba(255,255,255,0.06);
+  --border-hover: rgba(255,255,255,0.12);
+  --radius: 14px;
+  --radius-sm: 8px;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--bg-base);
+  color: var(--text-1);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+/* ── NAV ── */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 0 2rem;
+  background: rgba(6,6,9,0.82);
+  backdrop-filter: blur(20px) saturate(1.4);
+  border-bottom: 1px solid var(--border);
+  transition: all 0.3s;
+}
+.nav-inner {
+  max-width: 1100px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px;
+}
+.nav-logo {
+  font-family: var(--font-display);
+  font-weight: 700; font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+.nav-logo span { color: var(--accent); }
+.nav-links { display: flex; gap: 2rem; align-items: center; }
+.nav-links a {
+  font-size: 0.85rem; font-weight: 500;
+  color: var(--text-2); transition: color 0.2s;
+  letter-spacing: 0.01em;
+}
+.nav-links a:hover { color: var(--text-1); }
+.nav-cta {
+  padding: 0.45rem 1.1rem !important;
+  background: var(--accent) !important;
+  color: #fff !important;
+  border-radius: 8px;
+  font-weight: 600 !important;
+  font-size: 0.8rem !important;
+  transition: transform 0.2s, box-shadow 0.2s !important;
+}
+.nav-cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(67,97,238,0.35);
+}
+.nav-mobile { display: none; background: none; border: none; color: var(--text-1); cursor: pointer; padding: 4px; }
+
+/* ── HERO ── */
+.hero {
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  padding: 8rem 2rem 4rem;
+  position: relative; overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; top: -30%; left: 50%; transform: translateX(-50%);
+  width: 800px; height: 800px;
+  background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero-content {
+  max-width: 800px; text-align: center; position: relative;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.4rem 1rem; border-radius: 100px;
+  background: var(--green-glow); border: 1px solid rgba(16,185,129,0.25);
+  font-size: 0.78rem; font-weight: 500; color: var(--green);
+  margin-bottom: 2rem;
+  animation: pulse-badge 3s ease-in-out infinite;
+}
+.hero-badge .dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--green);
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+@keyframes pulse-dot {
+  0%,100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+@keyframes pulse-badge {
+  0%,100% { box-shadow: 0 0 0 0 rgba(16,185,129,0.15); }
+  50% { box-shadow: 0 0 0 8px rgba(16,185,129,0); }
+}
+.hero-photo {
+  width: 148px; height: 148px; border-radius: 50%;
+  margin: 0 auto 1.5rem;
+  border: 3px solid var(--border-hover);
+  overflow: hidden; position: relative;
+  background: var(--bg-elevated);
+}
+.hero-photo img {
+  width: 100%; height: 100%; object-fit: cover;
+}
+.hero-photo-placeholder {
+  width: 100%; height: 100%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2.8rem;
+  background: linear-gradient(135deg, var(--accent), var(--purple));
+  color: #fff; font-family: var(--font-display); font-weight: 700;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 3.8rem);
+  font-weight: 700; letter-spacing: -0.035em;
+  line-height: 1.1; margin-bottom: 0.5rem;
+}
+.hero h1 .gradient {
+  background: linear-gradient(135deg, var(--accent-light), var(--purple));
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero-role {
+  font-size: 1.12rem; color: var(--text-2);
+  font-weight: 500; margin-bottom: 0.75rem;
+}
+.hero-caption {
+  font-size: 0.92rem; color: var(--text-3);
+  margin-bottom: 2rem;
+  max-width: 540px; margin-left: auto; margin-right: auto;
+  line-height: 1.6;
+}
+.hero-caption .formal { font-style: italic; }
+.hero-caption .divider { display: inline; color: var(--text-3); margin: 0 0.3rem; }
+.hero-caption .informal { color: var(--text-2); }
+.hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.75rem 1.5rem; border-radius: 10px;
+  font-size: 0.88rem; font-weight: 600;
+  font-family: var(--font-body);
+  transition: all 0.25s; cursor: pointer; border: none;
+}
+.btn-primary {
+  background: var(--accent); color: #fff;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(67,97,238,0.35);
+}
+.btn-ghost {
+  background: transparent; color: var(--text-1);
+  border: 1px solid var(--border-hover);
+}
+.btn-ghost:hover {
+  background: var(--bg-elevated);
+  border-color: var(--text-3);
+}
+
+/* ── SECTIONS ── */
+section { padding: 6rem 2rem; }
+.section-inner { max-width: 1100px; margin: 0 auto; }
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem; font-weight: 500;
+  color: var(--accent); text-transform: uppercase;
+  letter-spacing: 0.15em; margin-bottom: 0.75rem;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 700; letter-spacing: -0.03em;
+  margin-bottom: 1rem;
+}
+.section-subtitle {
+  color: var(--text-2); font-size: 1rem;
+  max-width: 580px; margin-bottom: 3rem;
+}
+
+/* ── ABOUT ── */
+.about-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 3rem; align-items: start;
+}
+.about-text {
+  font-size: 1rem; color: var(--text-2);
+  line-height: 1.75;
+}
+.about-text p + p { margin-top: 1rem; }
+.about-stats {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.stat-card {
+  padding: 1.5rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.3s;
+}
+.stat-card:hover {
+  border-color: var(--accent);
+  background: var(--bg-card);
+}
+.stat-number {
+  font-family: var(--font-display);
+  font-size: 2rem; font-weight: 700;
+  color: var(--accent-light);
+  letter-spacing: -0.02em;
+}
+.stat-label {
+  font-size: 0.8rem; color: var(--text-3);
+  margin-top: 0.25rem;
+}
+.edu-card {
+  grid-column: 1 / -1;
+  padding: 1.25rem 1.5rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 0.5rem;
+}
+.edu-school {
+  font-family: var(--font-display);
+  font-weight: 600; font-size: 0.95rem;
+}
+.edu-detail {
+  font-size: 0.85rem; color: var(--text-2);
+  margin-top: 0.2rem;
+}
+.edu-meta {
+  text-align: right;
+}
+.edu-date {
+  font-family: var(--font-mono);
+  font-size: 0.78rem; color: var(--text-3);
+}
+.edu-gpa {
+  font-family: var(--font-mono);
+  font-size: 0.85rem; color: var(--accent-light);
+  font-weight: 600;
+}
+
+/* ── EXPERIENCE ── */
+#experience { background: var(--bg-surface); }
+.exp-list { display: flex; flex-direction: column; gap: 1.5rem; }
+.exp-card {
+  padding: 2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.3s;
+}
+.exp-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+}
+.exp-header {
+  display: flex; justify-content: space-between;
+  align-items: flex-start; margin-bottom: 0.25rem;
+  flex-wrap: wrap; gap: 0.5rem;
+}
+.exp-company {
+  font-family: var(--font-display);
+  font-size: 1.25rem; font-weight: 600;
+}
+.exp-role {
+  color: var(--accent-light); font-weight: 500;
+  font-size: 0.92rem; margin-bottom: 0.15rem;
+}
+.exp-location {
+  font-size: 0.82rem; color: var(--text-3);
+  margin-bottom: 1rem;
+}
+.exp-duration {
+  font-family: var(--font-mono);
+  font-size: 0.78rem; color: var(--text-3);
+  padding: 0.3rem 0.75rem;
+  background: var(--bg-elevated);
+  border-radius: 6px; white-space: nowrap;
+}
+.exp-bullets {
+  list-style: none; padding: 0;
+  display: flex; flex-direction: column; gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+.exp-bullets li {
+  position: relative; padding-left: 1.25rem;
+  color: var(--text-2); font-size: 0.9rem;
+  line-height: 1.65;
+}
+.exp-bullets li::before {
+  content: '▸';
+  position: absolute; left: 0; top: 0;
+  color: var(--accent); font-size: 0.85rem;
+}
+.exp-metrics {
+  display: flex; gap: 0.6rem; flex-wrap: wrap;
+}
+.metric-tag {
+  display: inline-flex; align-items: center; gap: 0.3rem;
+  padding: 0.3rem 0.75rem; border-radius: 100px;
+  font-size: 0.75rem; font-weight: 600;
+  font-family: var(--font-mono);
+}
+.metric-tag.green { background: var(--green-glow); color: var(--green); }
+.metric-tag.blue { background: var(--accent-glow); color: var(--accent-light); }
+.metric-tag.purple { background: rgba(139,92,246,0.12); color: var(--purple); }
+.metric-tag.amber { background: rgba(245,158,11,0.12); color: var(--amber); }
+.metric-tag.red { background: rgba(239,68,68,0.1); color: var(--red); }
+.exp-tech {
+  display: flex; gap: 0.45rem; flex-wrap: wrap;
+  margin-top: 1rem; padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+.tech-pill {
+  padding: 0.22rem 0.6rem;
+  background: var(--bg-elevated);
+  border-radius: 6px;
+  font-size: 0.72rem; color: var(--text-2);
+  font-family: var(--font-mono);
+}
+
+/* ── PROJECTS ── */
+.projects-grid {
+  display: grid; grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+.project-card {
+  padding: 2rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.3s;
+}
+.project-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+  box-shadow: 0 16px 50px rgba(0,0,0,0.25);
+}
+.project-top {
+  display: flex; justify-content: space-between;
+  align-items: flex-start; margin-bottom: 1rem;
+}
+.project-icon {
+  width: 46px; height: 46px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem;
+}
+.project-links { display: flex; gap: 0.75rem; }
+.project-links a {
+  color: var(--text-3); transition: color 0.2s;
+  font-size: 0.85rem;
+}
+.project-links a:hover { color: var(--accent-light); }
+.project-name {
+  font-family: var(--font-display);
+  font-size: 1.2rem; font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+.project-subtitle {
+  font-size: 0.82rem; color: var(--text-3);
+  font-family: var(--font-mono);
+  margin-bottom: 0.75rem;
+}
+.project-desc {
+  color: var(--text-2); font-size: 0.9rem;
+  line-height: 1.65; margin-bottom: 1.25rem;
+}
+.project-impact {
+  padding: 0.75rem 1rem; border-radius: var(--radius-sm);
+  background: var(--bg-card); margin-bottom: 1rem;
+  font-size: 0.82rem; color: var(--text-2);
+}
+.project-impact strong {
+  color: var(--green); font-family: var(--font-mono);
+}
+.project-stack {
+  display: flex; gap: 0.4rem; flex-wrap: wrap;
+}
+
+/* ── SKILLS ── */
+#skills { background: var(--bg-surface); }
+.skills-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.skill-group h3 {
+  font-family: var(--font-display);
+  font-size: 0.95rem; font-weight: 600;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.skill-tags {
+  display: flex; flex-wrap: wrap; gap: 0.45rem;
+}
+.skill-tag {
+  padding: 0.35rem 0.75rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.8rem; color: var(--text-2);
+  transition: all 0.2s;
+}
+.skill-tag:hover {
+  border-color: var(--accent);
+  color: var(--text-1);
+  background: var(--accent-glow);
+}
+.cert-row {
+  grid-column: 1 / -1;
+  display: flex; gap: 1rem; flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+.cert-badge {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.6rem 1rem;
+  background: var(--bg-card);
+  border: 1px solid rgba(67,97,238,0.2);
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem; font-weight: 500;
+  transition: all 0.2s;
+}
+.cert-badge:hover {
+  border-color: var(--accent);
+  background: var(--accent-glow);
+}
+.cert-badge .cert-icon {
+  font-size: 1.1rem;
+}
+
+/* ── CODING PROFILES ── */
+.profiles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+.profile-card {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.3s; cursor: pointer;
+}
+.profile-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+.profile-icon {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem; flex-shrink: 0;
+}
+.profile-info { flex: 1; }
+.profile-name {
+  font-family: var(--font-display);
+  font-weight: 600; font-size: 0.95rem;
+}
+.profile-handle {
+  color: var(--text-3); font-size: 0.78rem;
+  font-family: var(--font-mono);
+}
+.profile-arrow {
+  color: var(--text-3);
+  transition: transform 0.2s;
+}
+.profile-card:hover .profile-arrow {
+  transform: translateX(3px);
+  color: var(--accent-light);
+}
+
+/* ── CONTACT ── */
+#contact { background: var(--bg-surface); }
+.contact-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 3rem; align-items: start;
+}
+.contact-text {
+  font-size: 1rem; color: var(--text-2); line-height: 1.75;
+  margin-bottom: 2rem;
+}
+.contact-methods {
+  display: flex; flex-direction: column; gap: 1rem;
+}
+.contact-item {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: all 0.2s;
+}
+.contact-item:hover {
+  border-color: var(--accent);
+  background: var(--bg-elevated);
+}
+.contact-icon {
+  width: 38px; height: 38px; border-radius: 8px;
+  background: var(--accent-glow);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem; flex-shrink: 0;
+}
+.contact-label { font-size: 0.75rem; color: var(--text-3); }
+.contact-value { font-weight: 500; font-size: 0.9rem; }
+.contact-cta {
+  padding: 2rem;
+  background: linear-gradient(135deg, rgba(67,97,238,0.08), rgba(139,92,246,0.08));
+  border: 1px solid rgba(67,97,238,0.2);
+  border-radius: var(--radius);
+  text-align: center;
+}
+.contact-cta h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem; font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.contact-cta p {
+  color: var(--text-2); font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ── FOOTER ── */
+.footer {
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-3);
+  font-size: 0.78rem;
+  border-top: 1px solid var(--border);
+}
+
+/* ── SCROLL ANIMATIONS ── */
+.reveal {
+  opacity: 0; transform: translateY(28px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+.reveal.visible {
+  opacity: 1; transform: translateY(0);
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .nav-mobile { display: block; }
+  .nav-links.open {
+    display: flex; flex-direction: column;
+    position: absolute; top: 64px; left: 0; right: 0;
+    background: rgba(6,6,9,0.96); backdrop-filter: blur(20px);
+    padding: 1.5rem 2rem; gap: 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .hero { padding: 7rem 1.5rem 3rem; }
+  .about-grid, .contact-grid { grid-template-columns: 1fr; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .about-stats { grid-template-columns: 1fr 1fr; }
+  section { padding: 4rem 1.5rem; }
+  .exp-header { flex-direction: column; }
+  .edu-card { flex-direction: column; text-align: left; }
+  .edu-meta { text-align: left; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════ NAVIGATION ═══════════ -->
+<nav class="nav" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">rajat<span>.</span>sharma</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#profiles">Profiles</a>
+      <a href="#contact" class="nav-cta">Let's Talk →</a>
+    </div>
+    <button class="nav-mobile" id="navToggle" aria-label="Toggle menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="dot"></span>
+      Open to Opportunities
+    </div>
+
+    <div class="hero-photo">
+      <!-- ✏️ REPLACE with: <img src="your-photo.jpg" alt="Rajat Sharma" /> -->
+      <div class="hero-photo-placeholder">RS</div>
+    </div>
+
+    <h1>Rajat <span class="gradient">Sharma</span></h1>
+    <p class="hero-role">Software Engineer · UBS · AI & Data Infrastructure</p>
+    <p class="hero-caption">
+      <span class="formal">Building enterprise-grade systems that move billions in assets reliably.</span><span class="divider"> — </span><span class="informal">Equally comfortable debugging a Kubernetes cluster at 2 AM and explaining ESG metrics over coffee.</span>
+    </p>
+
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Get In Touch
+      </a>
+      <a href="https://drive.google.com/file/d/1tpslvsz3sZoxC5_JrgxP3_NIAxtSxIwA/view?usp=sharing" target="_blank" class="btn btn-ghost">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Download Resume
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ABOUT ═══════════ -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-label">// About Me</div>
+    <div class="section-title">Engineer who ships production systems at scale.</div>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I'm a Software Engineer at UBS with 3+ years of experience building high-reliability backend systems and data infrastructure for Investment Banking and ESG & Portfolio Risk. I've designed pipelines processing 1M+ daily alerts, automated manual workflows saving hundreds of business hours annually, and led cloud migrations across production-critical microservices.</p>
+        <p>My work sits at the intersection of backend engineering and business-critical data — I build systems that risk teams, compliance officers, and portfolio managers depend on daily. I think in terms of SLAs, not just syntax, and I measure my impact by business outcomes: reduced turnaround times, eliminated manual errors, and audit-ready infrastructure.</p>
+        <p>MNIT Jaipur graduate. 3× Microsoft Azure certified. Currently exploring opportunities where I can architect systems that directly drive revenue or reduce operational risk.</p>
+      </div>
+
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <div class="stat-number">3+</div>
+          <div class="stat-label">Years at UBS</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">1M+</div>
+          <div class="stat-label">Alerts/Day Validated</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">5+</div>
+          <div class="stat-label">Production Microservices</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">3×</div>
+          <div class="stat-label">Azure Certified</div>
+        </div>
+
+        <!-- Education card -->
+        <div class="edu-card">
+          <div>
+            <div class="edu-school">Malaviya National Institute of Technology (NIT), Jaipur</div>
+            <div class="edu-detail">B.Tech in Computer Science and Engineering</div>
+          </div>
+          <div class="edu-meta">
+            <div class="edu-gpa">CGPA: 7.55</div>
+            <div class="edu-date">Graduated May 2023</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ EXPERIENCE ═══════════ -->
+<section id="experience">
+  <div class="section-inner">
+    <div class="section-label">// Experience</div>
+    <div class="section-title">Impact measured in business outcomes, not commits.</div>
+    <div class="section-subtitle">3+ years at UBS across AI & Data Infrastructure, Investment Banking, and Engineering Internship.</div>
+
+    <div class="exp-list">
+
+      <!-- ROLE 1: Current -->
+      <div class="exp-card reveal">
+        <div class="exp-header">
+          <div>
+            <div class="exp-company">UBS</div>
+            <div class="exp-role">Software Engineer — AI & Data Infrastructure, ESG & Portfolio Risk</div>
+            <div class="exp-location">Pune, India</div>
+          </div>
+          <span class="exp-duration">Nov 2025 — Present</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Implemented new computational methods in ESG controllers to generate accurate portfolio results, resolving systematic data discrepancies and improving downstream reporting reliability for risk and compliance teams.</li>
+          <li>Automated the end-to-end portfolio reconciliation process using Python, replacing a manual workflow previously performed by the business side — reduced reconciliation turnaround time significantly and eliminated human error in data comparison.</li>
+          <li>Designed and implemented end-to-end Python data pipelines for 4 ESG reporting frameworks (Dial, TCFD, BETS, Factsheet), integrating portfolio holdings, benchmark weights, and model outputs across enterprise sources — consolidated 12 ESG metrics across 15 models into business-ready multi-sheet Excel deliverables using Pandas, NumPy, and Xlsxwriter.</li>
+        </ul>
+        <div class="exp-metrics">
+          <span class="metric-tag green">4 ESG frameworks automated</span>
+          <span class="metric-tag blue">15 models consolidated</span>
+          <span class="metric-tag purple">12 ESG metrics unified</span>
+          <span class="metric-tag amber">0 manual reconciliation errors</span>
+        </div>
+        <div class="exp-tech">
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">Pandas</span>
+          <span class="tech-pill">NumPy</span>
+          <span class="tech-pill">Xlsxwriter</span>
+          <span class="tech-pill">ESG Data</span>
+        </div>
+      </div>
+
+      <!-- ROLE 2: Backend Engineer -->
+      <div class="exp-card reveal">
+        <div class="exp-header">
+          <div>
+            <div class="exp-company">UBS</div>
+            <div class="exp-role">Backend Engineer — Investment Banking Technology</div>
+            <div class="exp-location">Pune, India</div>
+          </div>
+          <span class="exp-duration">Aug 2023 — Oct 2025</span>
+        </div>
+        <ul class="exp-bullets">
+          <li><strong>Alerts Framework (Java/Spring Boot):</strong> Built a lightweight Java-based health monitoring service validating 1M+ daily alerts across channels (popup, email, Symphony), enabling proactive detection of 95% of delivery failures.</li>
+          <li><strong>Azure Redis Cache Migration:</strong> Led migration with UAMI and RBAC for passwordless authentication across 5+ production microservices, improving security posture per internal audit standards.</li>
+          <li><strong>AKS Infrastructure:</strong> Drove Azure Kubernetes Service migration and infrastructure upgrades within the Alerts Framework ecosystem.</li>
+          <li><strong>UChat Automation:</strong> Designed a weekly Python automation script for UChat (UBS's WeCom wrapper) to detect mismatches in client metadata between internal ARP systems and Tencent — reduced manual compliance checks by 80%. Implemented secure two-way SSL authentication including certificate-based client auth, keystore setup, and environment validation.</li>
+          <li><strong>Azure Key Vault Migration:</strong> Led complete migration from NEO Micro Vault to Azure Key Vault using Terraform and UAMI — ensured seamless passwordless secret management for production Spring Boot workloads.</li>
+        </ul>
+        <div class="exp-metrics">
+          <span class="metric-tag green">1M+ alerts/day validated</span>
+          <span class="metric-tag blue">95% failure detection rate</span>
+          <span class="metric-tag purple">↓ 80% compliance checks</span>
+          <span class="metric-tag amber">5+ services migrated</span>
+          <span class="metric-tag red">0 password auth remaining</span>
+        </div>
+        <div class="exp-tech">
+          <span class="tech-pill">Java</span>
+          <span class="tech-pill">Spring Boot</span>
+          <span class="tech-pill">Azure AKS</span>
+          <span class="tech-pill">Redis</span>
+          <span class="tech-pill">Terraform</span>
+          <span class="tech-pill">Key Vault</span>
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">SSL/TLS</span>
+        </div>
+      </div>
+
+      <!-- ROLE 3: Intern -->
+      <div class="exp-card reveal">
+        <div class="exp-header">
+          <div>
+            <div class="exp-company">UBS</div>
+            <div class="exp-role">Software Engineer Intern</div>
+            <div class="exp-location">Pune, India</div>
+          </div>
+          <span class="exp-duration">Jan 2023 — Jul 2023</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Developed 50+ automated Pytest test cases to validate the UBS Alerts Framework delivery logic (TO, CC, BCC) and UI constraints — increased test coverage by 40% and reduced manual QA effort by 60%.</li>
+          <li>Built a Java-based health-check service that triggered test alerts via REST APIs and parsed JSON delivery status, sending daily email reports to detect failures like SSL exceptions or undelivered alerts.</li>
+        </ul>
+        <div class="exp-metrics">
+          <span class="metric-tag green">↑ 40% test coverage</span>
+          <span class="metric-tag blue">↓ 60% manual QA effort</span>
+          <span class="metric-tag purple">50+ automated test cases</span>
+        </div>
+        <div class="exp-tech">
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">Pytest</span>
+          <span class="tech-pill">Java</span>
+          <span class="tech-pill">REST APIs</span>
+          <span class="tech-pill">JSON</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ PROJECTS ═══════════ -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="section-label">// Projects</div>
+    <div class="section-title">Built to solve real problems.</div>
+    <div class="section-subtitle">Personal engineering work that reflects systems thinking beyond the job.</div>
+
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-top">
+          <div class="project-icon" style="background: var(--accent-glow);">🧠</div>
+          <div class="project-links">
+            <a href="https://github.com/rajatsharma0425-create" target="_blank">GitHub ↗</a>
+          </div>
+        </div>
+        <div class="project-name">Smart LLM Router (System-1 vs System-2)</div>
+        <div class="project-subtitle">Python · FastAPI · Groq API · Llama 3</div>
+        <div class="project-desc">
+          Built a production-inspired LLM routing system that classifies queries by complexity and routes them to the optimal model — Llama 3.1-8b for simple tasks (System-1) and Llama 3.3-70b for complex reasoning (System-2). Exposes a FastAPI REST endpoint returning classification, model used, latency, and cost estimate — optimising for cost, latency, and reasoning quality.
+        </div>
+        <div class="project-impact">
+          Impact: <strong>Cost-optimised inference</strong> · Routes simple queries to a model ~9× cheaper while preserving reasoning quality on complex tasks
+        </div>
+        <div class="project-stack">
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">FastAPI</span>
+          <span class="tech-pill">Groq API</span>
+          <span class="tech-pill">Llama 3.1-8b</span>
+          <span class="tech-pill">Llama 3.3-70b</span>
+          <span class="tech-pill">REST</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ SKILLS ═══════════ -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-label">// Technical Skills</div>
+    <div class="section-title">Tools of the trade.</div>
+    <div class="section-subtitle" style="margin-bottom: 2.5rem;">What I work with daily across backend, cloud, and data engineering.</div>
+
+    <div class="skills-categories">
+      <div class="skill-group reveal">
+        <h3>Languages</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">C++</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">Bash</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Frameworks & Libraries</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Spring Boot</span>
+          <span class="skill-tag">FastAPI</span>
+          <span class="skill-tag">Pytest</span>
+          <span class="skill-tag">Pandas</span>
+          <span class="skill-tag">JUnit</span>
+          <span class="skill-tag">Mockito</span>
+          <span class="skill-tag">NumPy</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Cloud & DevOps</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Azure AKS</span>
+          <span class="skill-tag">Key Vault</span>
+          <span class="skill-tag">Managed Identity</span>
+          <span class="skill-tag">App Service</span>
+          <span class="skill-tag">Terraform</span>
+          <span class="skill-tag">Azure CLI</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">Azure DevOps</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Databases</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Cosmos DB (Cassandra)</span>
+          <span class="skill-tag">Azure Redis</span>
+          <span class="skill-tag">Azure SQL</span>
+          <span class="skill-tag">MySQL</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Tools & Platforms</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">GitLab CI/CD</span>
+          <span class="skill-tag">Maven</span>
+          <span class="skill-tag">IntelliJ</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">Postman</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Other</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">REST APIs</span>
+          <span class="skill-tag">OOP</span>
+          <span class="skill-tag">Agile / Scrum</span>
+          <span class="skill-tag">Microservices</span>
+          <span class="skill-tag">Monitoring (Splunk)</span>
+          <span class="skill-tag">Neo Alerts</span>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="cert-row reveal">
+        <div class="cert-badge">
+          <span class="cert-icon">🏅</span>
+          Microsoft Certified: AI-900
+        </div>
+        <div class="cert-badge">
+          <span class="cert-icon">🏅</span>
+          Microsoft Certified: AZ-900
+        </div>
+        <div class="cert-badge">
+          <span class="cert-icon">🏅</span>
+          Microsoft Certified: DP-900
+        </div>
+        <div class="cert-badge">
+          <span class="cert-icon">📜</span>
+          Python Mega Course (Udemy)
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CODING PROFILES ═══════════ -->
+<section id="profiles">
+  <div class="section-inner">
+    <div class="section-label">// Coding Profiles</div>
+    <div class="section-title">Where I code in public.</div>
+    <div class="section-subtitle">Consistent contributions and problem-solving across platforms.</div>
+
+    <div class="profiles-grid">
+
+      <a href="https://github.com/rajatsharma0425-create" target="_blank" class="profile-card reveal">
+        <div class="profile-icon" style="background: rgba(255,255,255,0.06);">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+        </div>
+        <div class="profile-info">
+          <div class="profile-name">GitHub</div>
+          <div class="profile-handle">@rajatsharma0425-create</div>
+        </div>
+        <span class="profile-arrow">→</span>
+      </a>
+
+      <a href="https://www.linkedin.com/in/rajat-8713331aa" target="_blank" class="profile-card reveal">
+        <div class="profile-icon" style="background: rgba(10,102,194,0.12);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="#0A66C2"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </div>
+        <div class="profile-info">
+          <div class="profile-name">LinkedIn</div>
+          <div class="profile-handle">Rajat Sharma</div>
+        </div>
+        <span class="profile-arrow">→</span>
+      </a>
+
+      <a href="https://leetcode.com/u/rajat0425/" target="_blank" class="profile-card reveal">
+        <div class="profile-icon" style="background: rgba(245,158,11,0.1);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="var(--amber)"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l.257.22a1.381 1.381 0 0 0 1.949-.142c.514-.585.462-1.483-.115-2.005l-.257-.22a4.16 4.16 0 0 0-1.887-.935l.013-.013L14.44.456A1.374 1.374 0 0 0 13.483 0z"/></svg>
+        </div>
+        <div class="profile-info">
+          <div class="profile-name">LeetCode</div>
+          <div class="profile-handle">@rajat0425</div>
+        </div>
+        <span class="profile-arrow">→</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CONTACT ═══════════ -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-label">// Contact</div>
+    <div class="section-title">Let's build something together.</div>
+    <div class="section-subtitle">Currently open to full-time roles, consulting, and interesting collaborations in backend and data engineering.</div>
+
+    <div class="contact-grid">
+      <div class="contact-methods reveal">
+        <a href="mailto:rajatsharma0425@gmail.com" class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">rajatsharma0425@gmail.com</div>
+          </div>
+        </a>
+        <a href="tel:+919024760854" class="contact-item">
+          <div class="contact-icon">📱</div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">+91-9024760854</div>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/rajat-8713331aa" target="_blank" class="contact-item">
+          <div class="contact-icon">💼</div>
+          <div>
+            <div class="contact-label">LinkedIn</div>
+            <div class="contact-value">linkedin.com/in/rajat-sharma</div>
+          </div>
+        </a>
+        <a href="https://github.com/rajatsharma0425-create" target="_blank" class="contact-item">
+          <div class="contact-icon">🐙</div>
+          <div>
+            <div class="contact-label">GitHub</div>
+            <div class="contact-value">github.com/rajatsharma0425-create</div>
+          </div>
+        </a>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Location</div>
+            <div class="contact-value">Pune, India · Open to Remote / Relocation</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-cta reveal">
+        <h3>Looking for a referral?</h3>
+        <p>If my experience at UBS in backend engineering, cloud infrastructure, and ESG data systems aligns with a role at your company, I'd love to connect. Happy to share more over a quick call.</p>
+        <a href="mailto:rajatsharma0425@gmail.com?subject=Let's%20Connect%20—%20Opportunity%20for%20Rajat%20Sharma" class="btn btn-primary" style="width: 100%; justify-content: center;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Send me a message →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer">
+  <p>Designed & built by Rajat Sharma · © 2026 · All rights reserved</p>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) entry.target.classList.add('visible');
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+document.getElementById('navToggle').addEventListener('click', () => {
+  document.getElementById('navLinks').classList.toggle('open');
+});
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.getElementById('navLinks').classList.remove('open');
+  });
+});
+
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('navbar');
+  nav.style.borderBottomColor = window.scrollY > 50 ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.04)';
+});
+
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+  const scrollY = window.scrollY + 100;
+  sections.forEach(section => {
+    const top = section.offsetTop, height = section.offsetHeight;
+    const id = section.getAttribute('id');
+    const link = document.querySelector(`.nav-links a[href="#${id}"]`);
+    if (link) link.style.color = (scrollY >= top && scrollY < top + height) ? 'var(--text-1)' : '';
+  });
+});
+</script>
+
+</body>
+</html>
