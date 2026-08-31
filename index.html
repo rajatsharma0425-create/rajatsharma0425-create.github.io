@@ -508,6 +508,46 @@ section { padding: 6rem 2rem; }
   color: var(--accent-light);
 }
 
+/* ── HOBBIES ── */
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+.hobby-card {
+  display: flex; gap: 1rem; align-items: flex-start;
+  padding: 1.5rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.3s;
+}
+.hobby-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+.hobby-icon {
+  font-size: 1.8rem;
+  flex-shrink: 0;
+  width: 48px; height: 48px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--bg-card);
+  border-radius: 10px;
+}
+.hobby-name {
+  font-family: var(--font-display);
+  font-weight: 600; font-size: 1rem;
+  margin-bottom: 0.35rem;
+}
+.hobby-desc {
+  font-size: 0.85rem; color: var(--text-2);
+  line-height: 1.6;
+}
+@media (max-width: 768px) {
+  .hobbies-grid { grid-template-columns: 1fr; }
+}
+
 /* ── CONTACT ── */
 #contact { background: var(--bg-surface); }
 .contact-grid {
@@ -642,7 +682,7 @@ section { padding: 6rem 2rem; }
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
         Get In Touch
       </a>
-      <a href="https://drive.google.com/file/d/1YSt7B-Gm5Jy033TObcp7rhOnyAXKa0LN/view?usp=sharing" target="_blank" class="btn btn-ghost">
+      <a href="https://drive.google.com/file/d/1tpslvsz3sZoxC5_JrgxP3_NIAxtSxIwA/view?usp=sharing" target="_blank" class="btn btn-ghost">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         Download Resume
       </a>
@@ -809,9 +849,37 @@ section { padding: 6rem 2rem; }
   <div class="section-inner">
     <div class="section-label">// Projects</div>
     <div class="section-title">Built to solve real problems.</div>
-    <div class="section-subtitle">Personal engineering work that reflects systems thinking beyond the job.</div>
+    <div class="section-subtitle">From an AI Quest–winning GenAI platform to cost-optimised LLM infrastructure — engineering that goes beyond the day job.</div>
 
     <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-top">
+          <div class="project-icon" style="background: rgba(139,92,246,0.12);">🏷️</div>
+          <div class="project-links">
+            <span style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.3rem 0.75rem;background:rgba(245,158,11,0.12);color:var(--amber);border-radius:100px;font-size:0.72rem;font-weight:600;font-family:var(--font-mono);">🏆 AI Quest 2024 Finalist</span>
+          </div>
+        </div>
+        <div class="project-name">Tagging "AI"ong — Intelligent GenAI Tagging Engine</div>
+        <div class="project-subtitle">Azure OpenAI GPT-4 · RAG · Embeddings · Flask · Docker</div>
+        <div class="project-desc">
+          Built at UBS AI Quest 2024, an AI-powered document-tagging platform that replaced a stale, hard-to-maintain ontology system dependent on a third-party Stanford NLP pipeline. Engineered a Python/Flask REST API that ingests articles, generates candidate tags with Azure OpenAI GPT-4, builds semantic vectors via text embeddings, and matches them against UBS's proprietary ontology using cosine similarity — returning the most relevant company-specific tags. Applied RAG concepts with Azure AI Search to ground the model in live UBS ontology data (company, instrument, and tagging context), and designed the system to self-refresh the ontology over time using newly generated tags. Personally led implementation of the core tagging service (app.py), drove RAG architecture discussions, and represented the team on stage.
+        </div>
+        <div class="project-impact">
+          Impact: <strong>AI Quest Finalist</strong> · Selected among top entries from Pune · Showcased at Tech Unleashed 2024 · Projected to eliminate manual ontology maintenance and cut third-party NLP dependency
+        </div>
+        <div class="project-stack">
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">Flask</span>
+          <span class="tech-pill">Azure OpenAI GPT-4</span>
+          <span class="tech-pill">Text Embeddings</span>
+          <span class="tech-pill">RAG</span>
+          <span class="tech-pill">Azure AI Search</span>
+          <span class="tech-pill">scikit-learn</span>
+          <span class="tech-pill">Docker</span>
+          <span class="tech-pill">GitLab CI/CD</span>
+        </div>
+      </div>
 
       <div class="project-card reveal">
         <div class="project-top">
@@ -981,6 +1049,42 @@ section { padding: 6rem 2rem; }
         </div>
         <span class="profile-arrow">→</span>
       </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ BEYOND THE CODE ═══════════ -->
+<section id="hobbies">
+  <div class="section-inner">
+    <div class="section-label">// Beyond the Code</div>
+    <div class="section-title">When I'm not shipping features.</div>
+
+    <div class="hobbies-grid">
+
+      <div class="hobby-card reveal">
+        <div class="hobby-icon">🏎️</div>
+        <div class="hobby-content">
+          <div class="hobby-name">Formula 1</div>
+          <div class="hobby-desc">Race weekends are sacred. I follow the strategy calls, tyre deltas, and team radio drama with the same intensity I bring to production deployments.</div>
+        </div>
+      </div>
+
+      <div class="hobby-card reveal">
+        <div class="hobby-icon">♟️</div>
+        <div class="hobby-content">
+          <div class="hobby-name">Chess</div>
+          <div class="hobby-desc">Pattern recognition, thinking multiple moves ahead, staying calm under time pressure — turns out chess and debugging have a lot in common.</div>
+        </div>
+      </div>
+
+      <div class="hobby-card reveal">
+        <div class="hobby-icon">🏸</div>
+        <div class="hobby-content">
+          <div class="hobby-name">Badminton & Pickleball</div>
+          <div class="hobby-desc">Currently on a mission to pick up new racket sports. The learning curve is half the fun — same reason I love picking up new tech stacks.</div>
+        </div>
+      </div>
 
     </div>
   </div>
